@@ -80,6 +80,10 @@ Finish every goal before you run out of moves.
 | [iPhone screenshots](store/screenshots/app_store) | 8, 1320 x 2868 |
 | [iPad screenshots](store/screenshots/app_store_ipad) | 8, 2064 x 2752 |
 
+## 🛠️ Source code
+
+Built with Flutter. See the [development guide](DEVELOPMENT.md) to run, test and build the game.
+
 ---
 
 © 2026 Poppy Blast Adventure. All rights reserved.
