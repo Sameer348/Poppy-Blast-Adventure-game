@@ -14,7 +14,7 @@ Tap, Match & Pop Adventure
 
 ## Promotional text (max 170)
 ```
-Tap matching cubes, build rockets and bombs, and help Poppy through 100 colourful levels. Play anywhere, even offline.
+Tap matching cubes, build rockets and bombs, and help Poppy through 100 colorful levels. Play anywhere, even offline.
 ```
 
 ## Keywords (max 100)
@@ -29,13 +29,13 @@ Help Poppy and her friends blast their way through a bright world of puzzles!
 Tap two or more matching cubes to pop them. Clear bigger groups to make rockets, bombs and rainbow balls, then combine them for huge chain reactions. Plan ahead, because every level gives you a limited number of moves.
 
 HOW TO PLAY
-• Tap a group of 2 or more cubes of the same colour
+• Tap a group of 2 or more cubes of the same color
 • Match 5 cubes to make a rocket, 7 for a bomb and 9 for a rainbow ball
 • Finish every goal before you run out of moves
 • Score high to win 3 stars
 
 100 PUZZLE LEVELS
-Follow the map through five colourful worlds. Collect cubes, break crates, crack ice, open chains, smash stones and bring acorns safely down to the ground.
+Follow the map through five colorful worlds. Collect cubes, break crates, crack ice, open chains, smash stones and bring acorns safely down to the ground.
 
 POWERFUL BOOSTERS
 Stuck on a tricky level? Use the Hammer, Rocket, Bomb or Rainbow Ball exactly where you need it.
